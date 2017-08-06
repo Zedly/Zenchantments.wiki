@@ -1,3 +1,5 @@
+Playlist of enchantments: https://www.youtube.com/playlist?list=PLUUWnNzWuNTcqXb0hKA-NS7MmBdsuE0hU
+
 # Regular Enchantments
 
 Anthropomorphism: Found on Pickaxes. Level 1. Conflicts with Pierce and Switch. Spawns blocks to protect you when right sneak clicking, and attacks entities when left clicking
