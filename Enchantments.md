@@ -1,4 +1,4 @@
-Regular Enchantments
+# Regular Enchantments
 
 Anthropomorphism: Found on Pickaxes. Level 1. Conflicts with Pierce and Switch. Spawns blocks to protect you when right sneak clicking, and attacks entities when left clicking
 
@@ -130,7 +130,7 @@ Vortex: Found on Swords and Bows. Level 1. No Conflicts. Teleports mob loot and 
 
 Weight: Found on Boots. Levels 1-4. Conflicts with Speed and Meador. Slows the player down but makes them stronger and more resistant to knock back
 
-Admin Enchantments
+# Admin Enchantments
 
 Apocalypse: Seen on Bows. Level 1. Conflicts with Life. Unleashes hell.
 
